@@ -1,27 +1,31 @@
-# Functions Project
+class MaxFinder {
 
+    // method for integers
+    static int max(int a, int b) {
+        if (a > b) {
+            return a;
+        } else {
+            return b;
+        }
+    }
 
-### Objective
-The project's main focus is on understanding how to define, call, and use functions (methods) in Java, including return types, parameters, and function overloading.
-
-### Problem
-Write a Java program that finds the maximum value among integers and doubles using overloaded methods.
-
-### Implementation
-
-- inside the `MaxFinder` class, define a function `max` that takes two `int` parameters and returns the larger number.
-- Overload the `max` function, so it also takes two `double` parameters and returns the larger double.
-- In your `main` method:
-    - Call both versions of the `max` function with sample values, and print the results.
-
-```java
-public class MaxFinder {
-    // add your code here
+    // overloaded method for doubles
+    static double max(double a, double b) {
+        if (a > b) {
+            return a;
+        } else {
+            return b;
+        }
+    }
 
     public static void main(String[] args) {
-        // add your code here
+
+        int result1 = max(10, 20);
+        double result2 = max(5.5, 2.3)
+
+        System.out.println("Max int: " + result1);
+        System.out.println("Max double: " + result2);
+
+        System.out.println("Done")
     }
 }
-```
-
-
